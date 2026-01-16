@@ -1,55 +1,18 @@
 
 SYS255 – Lab 01: Virtual Firewall and Windows 10 Configuration
 Overview
-This lab introduced the basics of building a small enterprise network using Proxmox, pfSense, and a Windows 10 workstation. The goal was to configure a functional LAN/WAN environment, verify connectivity, and document the steps taken.
-Objectives
-- Learn the Proxmox virtualization environment
-- Configure pfSense firewall interfaces
-- Assign WAN/LAN IP addresses
-- Configure a Windows 10 client
-- Test connectivity (ping, tracert, browser)
-- Document unfamiliar concepts and commands
+Configuring A firewall in Proxmox and workstation. This lab is helpful for building a foundation when starting to use Proxmox.
 
-Firewall Configuration (fw01)
-Interface Assignment
-- net0 → WAN
-- net1 → LAN
-- Verified MAC addresses matched between Proxmox and pfSense
-- Assigned vtnet0 = WAN, vtnet1 = LAN
-WAN Configuration
-- IPv4 Address: 10.0.17.1XX
-- Subnet Mask: /24
-- Gateway: 10.0.17.2
-- DNS: 10.0.17.2
-- DHCP disabled
-- IPv6 disabled
-LAN Configuration
-- IPv4 Address: 10.0.5.2/24
-- No gateway (pfSense is the gateway)
-- DHCP disabled
-- IPv6 disabled
+When starting, we setup a second network device which is a LAN. Along with that we obtain a MAC address. 
+Then we power on the console of fw01. This allows us to put in a sequence of code to assign our WAN and LAN interfaces.
+Next we set an interface IP address in the console. 
+Then we enter the wk01 and set it to our name.
+Then you make yourself an admin inside of the workstation
+After doing so you check by using the whoami and hostname commands
+Then you set up the IP network settings with your IP address and the default gateway
+Then you set up Pf sense by typing the gateway into your google and setting up the wizard with hostname, domain and primary DNS
+Finally finish with the deliverables and make sure everything worked
 
-pfSense GUI Configuration
-General Settings
-- Hostname: fw01-andrew
-- Domain: andrew.local
-- Primary DNS: 8.8.8.8
-WAN Settings
-- Unchecked “Block private networks”
-User Settings
-- Set root password
-
-Windows Client Configuration (wks01)
-System Setup
-- Connected VM to LAN segment
-- Renamed system to wks01-andrew
-- Created new local admin account
-PowerShell Commands Executed
-whoami
-hostname
-ipconfig /all
-ping -n 1 google.com
-tracert -h 3 champlain.edu
 
 # Commands Used
 pfSense Shell
