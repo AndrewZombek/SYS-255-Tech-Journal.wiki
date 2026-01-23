@@ -8,13 +8,13 @@ In this Lab, I built a Windows Active Directory domain environment and tied toge
 6. Finally, we verified name resolution, authentication, and domain membership using DNS tools and command-line checks.
 
 # Problems
-Not connecting the wire of AD01 to the LAN, was connected to WAN instead. 
-fw01 was named fw1 so when commanding it caused problems.
-Reverse Lookup Zone was not created correctly so had to be fixed. 
+ - Not connecting the wire of AD01 to the LAN, was connected to WAN instead. 
+ - fw01 was named fw1 so when commanding it caused problems.
+ - Reverse Lookup Zone was not created correctly so had to be fixed. 
 
 # Commands
-nslookup 10.0.5.2
-nslookup fw01-Andrew
-nslookup Andrew.local
-whoami
-hostname
+ - nslookup 10.0.5.2
+ - nslookup fw01-Andrew
+ - nslookup Andrew.local
+ - whoami
+ - hostname
