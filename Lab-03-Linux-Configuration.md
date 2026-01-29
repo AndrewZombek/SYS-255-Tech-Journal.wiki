@@ -11,6 +11,7 @@ In this lab, we set up a simple Linux system inside our dhcp01.
 #Commands used
 
 **Networking / system setup**
+
 nmtui
 hostnamectl set-hostname dhcp01-yourname
 ip a
@@ -18,7 +19,9 @@ ip route
 ping google.com
 ping ad01
 ping fw01
+
 **User and privilege management**
+
 useradd yourusername
 passwd yourusername
 usermod -aG wheel yourusername
@@ -27,9 +30,13 @@ sudo
 sudo -i
 exit
 whoami
+
 **SSH access**
+
 ssh yourusername@dhcp01
+
 **Directory navigation & file system**
+
 pwd
 cd /home
 ls
@@ -39,10 +46,14 @@ man hier
 cd ~
 mkdir sys255
 cd sys255
+
 **Package management**
+
 dnf install tree
 sudo dnf install tree
+
 **Command history & hidden files**
+
 history
 ls
 ls -la
