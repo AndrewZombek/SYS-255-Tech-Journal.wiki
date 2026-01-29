@@ -8,7 +8,7 @@ In this lab, we set up a simple Linux system inside our dhcp01.
 - Getting around and sudo
 - History
 
-#Commands used
+# Commands used
 
 **Networking / system setup**
 
@@ -59,5 +59,5 @@ In this lab, we set up a simple Linux system inside our dhcp01.
 - ls -la
 - cat ~/.bash_history
 
-#Problems encountered
+# Problems encountered
 root vs normal user problems
